@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8535994b1ed7e04abb736251a5281b6, type: 3}
+  m_Name: Knockback Potion
+  m_EditorClassIdentifier: Assembly-CSharp::ItemSO
+  itemName: Jolt
+  itemDescription: Crackles with shock that sends foes flying backward on impact.
+  icon: {fileID: -7473796795795125683, guid: 2249293fd6f50a34e809e25c6a5d4d1b, type: 3}
+  isGold: 0
+  stacksize: 1
+  lootScaleX: 0.5
+  lootScaleY: 0.5
+  damage: 0
+  critChance: 0
+  knockforce: 5
+  stunTime: 0
+  attackCooldown: 0
+  speed: 0
+  jumpforce: 0
+  maxhealth: 0
+  currenthealth: 0
+  duaration: 30

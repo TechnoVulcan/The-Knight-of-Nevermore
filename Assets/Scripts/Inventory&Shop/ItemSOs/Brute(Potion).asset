@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8535994b1ed7e04abb736251a5281b6, type: 3}
+  m_Name: Brute(Potion)
+  m_EditorClassIdentifier: Assembly-CSharp::ItemSO
+  itemName: Brute
+  itemDescription: Boils in the throat and turns every swing into a heavy blow.
+  icon: {fileID: 7266133351090302976, guid: 0ec0b60f3d0f4f54da1504115b73d3b3, type: 3}
+  isGold: 0
+  stacksize: 1
+  lootScaleX: 0.5
+  lootScaleY: 0.5
+  damage: 4
+  critChance: 0
+  knockforce: 0
+  stunTime: 0
+  attackCooldown: 0
+  speed: 0
+  jumpforce: 0
+  maxhealth: 0
+  currenthealth: 0
+  duaration: 30

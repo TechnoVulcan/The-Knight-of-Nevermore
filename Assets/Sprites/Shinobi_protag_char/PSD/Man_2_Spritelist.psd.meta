@@ -1,0 +1,2314 @@
+fileFormatVersion: 2
+guid: 79079a5cc9e660d48b21c0e90657430c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -392180284321980015
+    second: Man_2_Spritelist_0
+  - first:
+      213: 8089671802505011636
+    second: Man_2_Spritelist_1
+  - first:
+      213: -6953167248552493275
+    second: Man_2_Spritelist_2
+  - first:
+      213: -5215093267503132562
+    second: Man_2_Spritelist_3
+  - first:
+      213: -708629961697851085
+    second: Man_2_Spritelist_4
+  - first:
+      213: -4988094179804772144
+    second: Man_2_Spritelist_5
+  - first:
+      213: 1023951772811877336
+    second: Man_2_Spritelist_6
+  - first:
+      213: -6422614184049575280
+    second: Man_2_Spritelist_7
+  - first:
+      213: -6919199456793169672
+    second: Man_2_Spritelist_8
+  - first:
+      213: -1292948173485148176
+    second: Man_2_Spritelist_9
+  - first:
+      213: 5349740603735834543
+    second: Man_2_Spritelist_10
+  - first:
+      213: 2403841210864305259
+    second: Man_2_Spritelist_11
+  - first:
+      213: 971888389629469739
+    second: Man_2_Spritelist_12
+  - first:
+      213: -4305170207600655092
+    second: Man_2_Spritelist_13
+  - first:
+      213: -6436431599592316359
+    second: Man_2_Spritelist_14
+  - first:
+      213: 4188293321700290603
+    second: Man_2_Spritelist_15
+  - first:
+      213: -6026940274775135713
+    second: Man_2_Spritelist_16
+  - first:
+      213: -1114847651529502351
+    second: Man_2_Spritelist_17
+  - first:
+      213: 2256061611218629818
+    second: Man_2_Spritelist_18
+  - first:
+      213: -1530519981990916435
+    second: Man_2_Spritelist_19
+  - first:
+      213: -6894883584027267731
+    second: Man_2_Spritelist_20
+  - first:
+      213: -6160082623460814616
+    second: Man_2_Spritelist_21
+  - first:
+      213: 1127166053429915732
+    second: Man_2_Spritelist_22
+  - first:
+      213: 2074228410317867787
+    second: Man_2_Spritelist_23
+  - first:
+      213: 6439353371100700250
+    second: Man_2_Spritelist_24
+  - first:
+      213: -1276429807910095669
+    second: Man_2_Spritelist_25
+  - first:
+      213: 145633066773370581
+    second: Man_2_Spritelist_26
+  - first:
+      213: 1887055621913879749
+    second: Man_2_Spritelist_27
+  - first:
+      213: 2659588948015203056
+    second: Man_2_Spritelist_28
+  - first:
+      213: -5825450291621512976
+    second: Man_2_Spritelist_29
+  - first:
+      213: 2177369972532928898
+    second: Man_2_Spritelist_30
+  - first:
+      213: 159218708659661179
+    second: Man_2_Spritelist_31
+  - first:
+      213: -8690229950530840971
+    second: Man_2_Spritelist_32
+  - first:
+      213: -2046677805571985618
+    second: Man_2_Spritelist_33
+  - first:
+      213: 6169271804591203132
+    second: Man_2_Spritelist_34
+  - first:
+      213: 937819811059436410
+    second: Man_2_Spritelist_35
+  - first:
+      213: 3371771247566523173
+    second: Man_2_Spritelist_36
+  - first:
+      213: -7960045168999435772
+    second: Man_2_Spritelist_37
+  - first:
+      213: 1279380442405955535
+    second: Man_2_Spritelist_38
+  - first:
+      213: -1418786807187397450
+    second: Man_2_Spritelist_39
+  - first:
+      213: 7664976000335544495
+    second: Man_2_Spritelist_40
+  - first:
+      213: 5876099957039906658
+    second: Man_2_Spritelist_41
+  - first:
+      213: 3040102150318516885
+    second: Man_2_Spritelist_42
+  - first:
+      213: -6820981015470041362
+    second: Man_2_Spritelist_43
+  - first:
+      213: -1688924792236289569
+    second: Man_2_Spritelist_44
+  - first:
+      213: 7472692359607323657
+    second: Man_2_Spritelist_45
+  - first:
+      213: 2803442402999414319
+    second: Man_2_Spritelist_46
+  - first:
+      213: -6673274070760180714
+    second: Man_2_Spritelist_47
+  - first:
+      213: 7446168173671090413
+    second: Man_2_Spritelist_48
+  - first:
+      213: -8271476786904120977
+    second: Man_2_Spritelist_49
+  - first:
+      213: 3487193567834986583
+    second: Man_2_Spritelist_50
+  - first:
+      213: -2767603903232611331
+    second: Man_2_Spritelist_51
+  - first:
+      213: 4438611075831136712
+    second: Man_2_Spritelist_52
+  - first:
+      213: -1801353176838098372
+    second: Man_2_Spritelist_53
+  - first:
+      213: -4824172345061326487
+    second: Man_2_Spritelist_54
+  - first:
+      213: -3761757999134501232
+    second: Man_2_Spritelist_55
+  - first:
+      213: 6706970310625482610
+    second: Man_2_Spritelist_56
+  - first:
+      213: 8328282271926669429
+    second: Man_2_Spritelist_57
+  - first:
+      213: -9030984201216625022
+    second: Man_2_Spritelist_58
+  - first:
+      213: -3262148207450513925
+    second: Man_2_Spritelist_59
+  - first:
+      213: 3390830856574926283
+    second: Man_2_Spritelist_60
+  - first:
+      213: -4388725884402207973
+    second: Man_2_Spritelist_61
+  - first:
+      213: 903157550504928847
+    second: Man_2_Spritelist_62
+  - first:
+      213: 1252312251046407206
+    second: Man_2_Spritelist_63
+  - first:
+      213: 929234175442071442
+    second: Man_2_Spritelist_64
+  - first:
+      213: 2054576053220272451
+    second: Man_2_Spritelist_65
+  - first:
+      213: 6632326203204937684
+    second: Man_2_Spritelist_66
+  - first:
+      213: -1699561870982880762
+    second: Man_2_Spritelist_67
+  - first:
+      213: -946313183490270468
+    second: Man_2_Spritelist_68
+  - first:
+      213: 4329100181709873192
+    second: Man_2_Spritelist_69
+  - first:
+      213: -6271867114521646993
+    second: Man_2_Spritelist_70
+  - first:
+      213: 6567763615816553404
+    second: Man_2_Spritelist_71
+  - first:
+      213: 9110112068017278169
+    second: Man_2_Spritelist_72
+  - first:
+      213: -3373575761691700604
+    second: Man_2_Spritelist_73
+  - first:
+      213: 863630347366628742
+    second: Man_2_Spritelist_74
+  - first:
+      213: 8775970551222065775
+    second: Man_2_Spritelist_75
+  - first:
+      213: -1782876666967203066
+    second: Man_2_Spritelist_76
+  - first:
+      213: -6749993598422572856
+    second: Man_2_Spritelist_77
+  - first:
+      213: 6453764303737873607
+    second: Man_2_Spritelist_78
+  - first:
+      213: 3517340403023074360
+    second: Man_2_Spritelist_79
+  - first:
+      213: 8379035320540864216
+    second: Man_2_Spritelist_80
+  - first:
+      213: 1993948776337394267
+    second: Man_2_Spritelist_81
+  - first:
+      213: 7197784982464007521
+    second: Man_2_Spritelist_82
+  - first:
+      213: 4807422375709483762
+    second: Man_2_Spritelist_83
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Man_2_Spritelist_0
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1151
+        width: 39
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 191a319fb12be8af0800000000000000
+      internalID: -392180284321980015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_1
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 1151
+        width: 66
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b12ec9b4a9444070800000000000000
+      internalID: 8089671802505011636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_2
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 1151
+        width: 42
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ff5261a33618f90800000000000000
+      internalID: -6953167248552493275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_3
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1151
+        width: 43
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e60d1ffcd4440a7b0800000000000000
+      internalID: -5215093267503132562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_4
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 1151
+        width: 47
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3390dc7edc07a26f0800000000000000
+      internalID: -708629961697851085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_5
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 1151
+        width: 58
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d80b8285cab6cab0800000000000000
+      internalID: -4988094179804772144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_6
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 1151
+        width: 54
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8db559556bec53e00800000000000000
+      internalID: 1023951772811877336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_7
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 1044
+        width: 49
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09af6569d6a4ed6a0800000000000000
+      internalID: -6422614184049575280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_8
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 1048
+        width: 49
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f074c7e0c01aff90800000000000000
+      internalID: -6919199456793169672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_9
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 1052
+        width: 48
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f77d6e8c768e0ee0800000000000000
+      internalID: -1292948173485148176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_10
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 1051
+        width: 46
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf78262cb81e3a40800000000000000
+      internalID: 5349740603735834543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_11
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 1045
+        width: 44
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b64030e58d82c5120800000000000000
+      internalID: 2403841210864305259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_12
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 1047
+        width: 53
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b24e0315757dc7d00800000000000000
+      internalID: 971888389629469739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_13
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 1056
+        width: 51
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c054e568186f044c0800000000000000
+      internalID: -4305170207600655092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_14
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 1057
+        width: 50
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9326335df833da6a0800000000000000
+      internalID: -6436431599592316359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_15
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 1051
+        width: 49
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b203617e59ecf1a30800000000000000
+      internalID: 4188293321700290603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_16
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 915
+        width: 38
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1a688f80c10c5ca0800000000000000
+      internalID: -6026940274775135713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_17
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 921
+        width: 39
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 171d7e7b7f34780f0800000000000000
+      internalID: -1114847651529502351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_18
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 920
+        width: 40
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab4f41015142f4f10800000000000000
+      internalID: 2256061611218629818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_19
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 911
+        width: 42
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae4bc77f2082cae0800000000000000
+      internalID: -1530519981990916435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_20
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 909
+        width: 33
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6de16639e37050a0800000000000000
+      internalID: -6894883584027267731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_21
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 915
+        width: 35
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e0df81dd7df28aa0800000000000000
+      internalID: -6160082623460814616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_22
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 916
+        width: 37
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 450b199bd8f74af00800000000000000
+      internalID: 1127166053429915732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_23
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 912
+        width: 38
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0b050cdfb329cc10800000000000000
+      internalID: 2074228410317867787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_24
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 908
+        width: 38
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5edbab16cd2d5950800000000000000
+      internalID: 6439353371100700250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_25
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 767
+        width: 60
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc47cce3ad5394ee0800000000000000
+      internalID: -1276429807910095669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_26
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 767
+        width: 60
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d6d39ca084650200800000000000000
+      internalID: 145633066773370581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_27
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 767
+        width: 60
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c4a49f071b203a10800000000000000
+      internalID: 1887055621913879749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_28
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 767
+        width: 60
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f2400f9e02c8e420800000000000000
+      internalID: 2659588948015203056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_29
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 767
+        width: 60
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f8343703d7d72fa0800000000000000
+      internalID: -5825450291621512976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_30
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 767
+        width: 60
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2816d6d2472973e10800000000000000
+      internalID: 2177369972532928898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_31
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 767
+        width: 60
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b79614b6298a53200800000000000000
+      internalID: 159218708659661179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_32
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 767
+        width: 60
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 576162e17e9166780800000000000000
+      internalID: -8690229950530840971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_33
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 639
+        width: 39
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2fa43d216db893e0800000000000000
+      internalID: -2046677805571985618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_34
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 641
+        width: 33
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c33ed732508ad9550800000000000000
+      internalID: 6169271804591203132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_35
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 646
+        width: 43
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b858d362ec30d00800000000000000
+      internalID: 937819811059436410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_36
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 656
+        width: 41
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b0413d510face20800000000000000
+      internalID: 3371771247566523173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_37
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 660
+        width: 41
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40279b9c71d388190800000000000000
+      internalID: -7960045168999435772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_38
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 657
+        width: 35
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc76032ebb541c110800000000000000
+      internalID: 1279380442405955535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_39
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 639
+        width: 46
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b4a5997ae47f4ce0800000000000000
+      internalID: -1418786807187397450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_40
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 511
+        width: 60
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa005efbf077f5a60800000000000000
+      internalID: 7664976000335544495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_41
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 511
+        width: 45
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f3d0c27c91c8150800000000000000
+      internalID: 5876099957039906658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_42
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 511
+        width: 39
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ae2ae6ccc903a20800000000000000
+      internalID: 3040102150318516885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_43
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 511
+        width: 35
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee69931d7e10751a0800000000000000
+      internalID: -6820981015470041362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_44
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 511
+        width: 58
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd1d76a89dbbf88e0800000000000000
+      internalID: -1688924792236289569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_45
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 511
+        width: 61
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90c8b2aeb1654b760800000000000000
+      internalID: 7472692359607323657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_46
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 383
+        width: 44
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e2c032304d7e620800000000000000
+      internalID: 2803442402999414319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_47
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 383
+        width: 44
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 614b383d694c363a0800000000000000
+      internalID: -6673274070760180714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_48
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 383
+        width: 44
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de80c71a08a165760800000000000000
+      internalID: 7446168173671090413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_49
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 383
+        width: 44
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f61c0bcbfafc53d80800000000000000
+      internalID: -8271476786904120977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_50
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 383
+        width: 44
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 758d4d1f210056030800000000000000
+      internalID: 3487193567834986583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_51
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 383
+        width: 44
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfbe5d4d9ee7799d0800000000000000
+      internalID: -2767603903232611331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_52
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 255
+        width: 44
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c18707b14d199d30800000000000000
+      internalID: 4438611075831136712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_53
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 255
+        width: 35
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c323b8364de4007e0800000000000000
+      internalID: -1801353176838098372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_54
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 255
+        width: 39
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9614b5dcfc81d0db0800000000000000
+      internalID: -4824172345061326487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_55
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 255
+        width: 52
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0969a9ac70d8bcbc0800000000000000
+      internalID: -3761757999134501232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_56
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 255
+        width: 56
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2775ce366f1f31d50800000000000000
+      internalID: 6706970310625482610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_57
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 255
+        width: 56
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5705f57e990049370800000000000000
+      internalID: 8328282271926669429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_58
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 255
+        width: 45
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 286715a97bf7ba280800000000000000
+      internalID: -9030984201216625022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_59
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 255
+        width: 42
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfd1c3a2d758ab2d0800000000000000
+      internalID: -3262148207450513925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_60
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 255
+        width: 40
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcdf49bd2b6ae0f20800000000000000
+      internalID: 3390830856574926283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_61
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 255
+        width: 38
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b13f4a38f0d1813c0800000000000000
+      internalID: -4388725884402207973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_62
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 127
+        width: 47
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f46ee0ec109a88c00800000000000000
+      internalID: 903157550504928847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_63
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 127
+        width: 47
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62cad777b5b116110800000000000000
+      internalID: 1252312251046407206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_64
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 127
+        width: 47
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29fa06c2f8d45ec00800000000000000
+      internalID: 929234175442071442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_65
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 127
+        width: 43
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 349e738e802538c10800000000000000
+      internalID: 2054576053220272451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_66
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 127
+        width: 40
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d7ab80da81ca0c50800000000000000
+      internalID: 6632326203204937684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_67
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 127
+        width: 43
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6026446ab71f968e0800000000000000
+      internalID: -1699561870982880762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_68
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 127
+        width: 47
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfa1bc36c250ed2f0800000000000000
+      internalID: -946313183490270468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_69
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 127
+        width: 48
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82065efbdad041c30800000000000000
+      internalID: 4329100181709873192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_70
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 127
+        width: 47
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f68ab70d61ad5f8a0800000000000000
+      internalID: -6271867114521646993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_71
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 127
+        width: 44
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb31b790632652b50800000000000000
+      internalID: 6567763615816553404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_72
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 127
+        width: 40
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dc4b2e88ae9d6e70800000000000000
+      internalID: 9110112068017278169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_73
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 127
+        width: 43
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4829f7df7b6ae21d0800000000000000
+      internalID: -3373575761691700604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_74
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 0
+        width: 57
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68df808a93b3cfb00800000000000000
+      internalID: 863630347366628742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_75
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 0
+        width: 57
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6a51e028b28ac970800000000000000
+      internalID: 8775970551222065775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_76
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 0
+        width: 57
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60366131e13f147e0800000000000000
+      internalID: -1782876666967203066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_77
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 0
+        width: 57
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c0acd1d5943352a0800000000000000
+      internalID: -6749993598422572856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_78
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 0
+        width: 57
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c46464d070609950800000000000000
+      internalID: 6453764303737873607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_79
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 0
+        width: 57
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 834d15cf57a10d030800000000000000
+      internalID: 3517340403023074360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_80
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 0
+        width: 57
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de1a41ea30584470800000000000000
+      internalID: 8379035320540864216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_81
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 0
+        width: 57
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5a4ae109ddebab10800000000000000
+      internalID: 1993948776337394267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_82
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 0
+        width: 57
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d88695e4ba3e360800000000000000
+      internalID: 7197784982464007521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Man_2_Spritelist_83
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 0
+        width: 57
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f2ad6d0e2567b240800000000000000
+      internalID: 4807422375709483762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Man_2_Spritelist_0: -392180284321980015
+      Man_2_Spritelist_1: 8089671802505011636
+      Man_2_Spritelist_10: 5349740603735834543
+      Man_2_Spritelist_11: 2403841210864305259
+      Man_2_Spritelist_12: 971888389629469739
+      Man_2_Spritelist_13: -4305170207600655092
+      Man_2_Spritelist_14: -6436431599592316359
+      Man_2_Spritelist_15: 4188293321700290603
+      Man_2_Spritelist_16: -6026940274775135713
+      Man_2_Spritelist_17: -1114847651529502351
+      Man_2_Spritelist_18: 2256061611218629818
+      Man_2_Spritelist_19: -1530519981990916435
+      Man_2_Spritelist_2: -6953167248552493275
+      Man_2_Spritelist_20: -6894883584027267731
+      Man_2_Spritelist_21: -6160082623460814616
+      Man_2_Spritelist_22: 1127166053429915732
+      Man_2_Spritelist_23: 2074228410317867787
+      Man_2_Spritelist_24: 6439353371100700250
+      Man_2_Spritelist_25: -1276429807910095669
+      Man_2_Spritelist_26: 145633066773370581
+      Man_2_Spritelist_27: 1887055621913879749
+      Man_2_Spritelist_28: 2659588948015203056
+      Man_2_Spritelist_29: -5825450291621512976
+      Man_2_Spritelist_3: -5215093267503132562
+      Man_2_Spritelist_30: 2177369972532928898
+      Man_2_Spritelist_31: 159218708659661179
+      Man_2_Spritelist_32: -8690229950530840971
+      Man_2_Spritelist_33: -2046677805571985618
+      Man_2_Spritelist_34: 6169271804591203132
+      Man_2_Spritelist_35: 937819811059436410
+      Man_2_Spritelist_36: 3371771247566523173
+      Man_2_Spritelist_37: -7960045168999435772
+      Man_2_Spritelist_38: 1279380442405955535
+      Man_2_Spritelist_39: -1418786807187397450
+      Man_2_Spritelist_4: -708629961697851085
+      Man_2_Spritelist_40: 7664976000335544495
+      Man_2_Spritelist_41: 5876099957039906658
+      Man_2_Spritelist_42: 3040102150318516885
+      Man_2_Spritelist_43: -6820981015470041362
+      Man_2_Spritelist_44: -1688924792236289569
+      Man_2_Spritelist_45: 7472692359607323657
+      Man_2_Spritelist_46: 2803442402999414319
+      Man_2_Spritelist_47: -6673274070760180714
+      Man_2_Spritelist_48: 7446168173671090413
+      Man_2_Spritelist_49: -8271476786904120977
+      Man_2_Spritelist_5: -4988094179804772144
+      Man_2_Spritelist_50: 3487193567834986583
+      Man_2_Spritelist_51: -2767603903232611331
+      Man_2_Spritelist_52: 4438611075831136712
+      Man_2_Spritelist_53: -1801353176838098372
+      Man_2_Spritelist_54: -4824172345061326487
+      Man_2_Spritelist_55: -3761757999134501232
+      Man_2_Spritelist_56: 6706970310625482610
+      Man_2_Spritelist_57: 8328282271926669429
+      Man_2_Spritelist_58: -9030984201216625022
+      Man_2_Spritelist_59: -3262148207450513925
+      Man_2_Spritelist_6: 1023951772811877336
+      Man_2_Spritelist_60: 3390830856574926283
+      Man_2_Spritelist_61: -4388725884402207973
+      Man_2_Spritelist_62: 903157550504928847
+      Man_2_Spritelist_63: 1252312251046407206
+      Man_2_Spritelist_64: 929234175442071442
+      Man_2_Spritelist_65: 2054576053220272451
+      Man_2_Spritelist_66: 6632326203204937684
+      Man_2_Spritelist_67: -1699561870982880762
+      Man_2_Spritelist_68: -946313183490270468
+      Man_2_Spritelist_69: 4329100181709873192
+      Man_2_Spritelist_7: -6422614184049575280
+      Man_2_Spritelist_70: -6271867114521646993
+      Man_2_Spritelist_71: 6567763615816553404
+      Man_2_Spritelist_72: 9110112068017278169
+      Man_2_Spritelist_73: -3373575761691700604
+      Man_2_Spritelist_74: 863630347366628742
+      Man_2_Spritelist_75: 8775970551222065775
+      Man_2_Spritelist_76: -1782876666967203066
+      Man_2_Spritelist_77: -6749993598422572856
+      Man_2_Spritelist_78: 6453764303737873607
+      Man_2_Spritelist_79: 3517340403023074360
+      Man_2_Spritelist_8: -6919199456793169672
+      Man_2_Spritelist_80: 8379035320540864216
+      Man_2_Spritelist_81: 1993948776337394267
+      Man_2_Spritelist_82: 7197784982464007521
+      Man_2_Spritelist_83: 4807422375709483762
+      Man_2_Spritelist_9: -1292948173485148176
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

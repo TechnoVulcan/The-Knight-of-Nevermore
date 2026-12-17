@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8535994b1ed7e04abb736251a5281b6, type: 3}
+  m_Name: Gold Bag
+  m_EditorClassIdentifier: Assembly-CSharp::ItemSO
+  itemName: Gold Bag
+  itemDescription: A gold bag.... roughly worth 10 gold coin.
+  icon: {fileID: -7942359355602504142, guid: 6463fa8478162c14ba294b5d2635651d, type: 3}
+  isGold: 1
+  stacksize: 64
+  lootScaleX: 2
+  lootScaleY: 2
+  damage: 0
+  critChance: 0
+  knockforce: 0
+  stunTime: 0
+  attackCooldown: 0
+  speed: 0
+  jumpforce: 0
+  maxhealth: 0
+  currenthealth: 0
+  duaration: 0
